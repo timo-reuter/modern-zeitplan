@@ -2,7 +2,8 @@
 
 Eine kompakte, moderne Home-Assistant-Karte zum Anzeigen und Einstellen eines Zeitplans mit vier `input_datetime`-Entitäten (nur Uhrzeit, `time-only`): **Werktag auf / zu** und **Wochenende auf / zu**. Im selben Design wie die *Modern Temperature Chart Card*, der *Modern Mehrfach-Dimm-Schalter*, der *Modern Mehrfach-Schalter* und der *Modern Rollo-Schalter*.
 
-![Modern Zeitplan](https://raw.githubusercontent.com/timo-reuter/modern-zeitplan/main/screenshot.png)
+![Modern Zeitplan hell](https://raw.githubusercontent.com/timo-reuter/modern-zeitplan/main/modern-zeitplan-hell.png)
+![Modern Zeitplan dunkel](https://raw.githubusercontent.com/timo-reuter/modern-zeitplan/main/modern-zeitplan-dunkel.png)
 
 ## Highlights
 

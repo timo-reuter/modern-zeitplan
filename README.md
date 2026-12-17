@@ -2,7 +2,8 @@
 
 Eine schlanke, eigenständige Home-Assistant-Custom-Card zum Anzeigen und Bearbeiten von vier `input_datetime`-Entitäten (nur Uhrzeit, `time-only`). Gestaltet im einheitlichen Design-System der *Modern Temperature Chart Card*, des *Modern Mehrfach-Dimm-Schalters*, des *Modern Mehrfach-Schalters* und des *Modern Rollo-Schalters*.
 
-![Modern Zeitplan](screenshot.png)
+![Modern Zeitplan hell](modern-zeitplan-hell.png)
+![Modern Zeitplan dunkel](modern-zeitplan-dunkel.png)
 
 ## Funktionen
 
